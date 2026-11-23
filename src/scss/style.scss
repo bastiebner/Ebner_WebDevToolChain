@@ -1,0 +1,78 @@
+@import "bootstrap/scss/functions";
+
+// Bootstrap-Variablen vor den Standardwerten überschreiben.
+$primary: #c5f36b;
+$body-bg: #f5f6ef;
+$body-color: #192e27;
+$link-color: #305b48;
+$font-family-sans-serif: Inter, "Segoe UI", system-ui, sans-serif;
+$border-radius: 0.5rem;
+
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/utilities/api";
+
+// Der Build kopiert die Font-Dateien neben die kompilierte CSS-Datei.
+$bootstrap-icons-font-dir: "./fonts";
+@import "bootstrap-icons/font/bootstrap-icons";
+
+.demo {
+  max-width: 64rem;
+  padding-block: clamp(1rem, 5vw, 3.5rem);
+}
+
+.hero {
+  padding: clamp(1.5rem, 6vw, 4rem);
+  border-radius: 1.25rem;
+  background: #19332a;
+  color: #fff;
+
+  h1 {
+    max-width: 10ch;
+    margin-bottom: 1rem;
+    font-size: clamp(2.6rem, 7vw, 5.75rem);
+    font-weight: 750;
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+  }
+
+  p {
+    margin-bottom: 1.5rem;
+    color: #d6e4db;
+    font-size: 1.1rem;
+  }
+}
+
+.demo-card {
+  height: 100%;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid #dce3d7;
+  border-radius: 1rem;
+  background: #fff;
+
+  h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+  }
+
+  pre {
+    margin-bottom: 0;
+    padding: 0.85rem 1rem;
+    border-radius: 0.5rem;
+    background: #edf2e8;
+  }
+
+  code {
+    color: #305b48;
+  }
+}

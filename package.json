@@ -1,0 +1,24 @@
+{
+  "name": "bootstrap-sass-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MEDT-Übung zur Webdev Toolchain",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "prescss:build": "node scripts/copy-fonts.cjs",
+    "scss:build": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import --style=compressed src/scss/style.scss dist/css/style.css",
+    "prescss:watch": "node scripts/copy-fonts.cjs",
+    "scss:watch": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import --style=compressed --watch src/scss/style.scss:dist/css/style.css",
+    "serve": "browser-sync start --config bs-config.cjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "sass": "^1.108.2"
+  }
+}
